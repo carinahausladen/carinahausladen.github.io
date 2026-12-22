@@ -11,27 +11,6 @@ the desired position.
 
 ## Excluded publications (removed from `_data/publications.yml`)
 
-### Beyond the Townhall (arXiv 2026)
-```yaml
-- title: "Beyond the Townhall: Spatial Anchoring and LLM Agents for Scalable Participatory Urban Planning"
-  authors: C. I. Hausladen, J. A. Sánchez-Vaquerizo, M. Siebenmann, A. Capozzi, S. Mahajan, D. Helbing
-  venue: arXiv preprint
-  venue_short: arXiv 2026
-  year: 2026
-  image: /images/lausanne-nzz.jpg
-  url: https://arxiv.org/abs/2604.16348
-  arxiv: https://arxiv.org/abs/2604.16348
-  press: https://sustainableswitzerland.ch/artikel/eth/jenseits-der-gemeindeversammlung-wie-visualisierung-die-schweizer-demokratie-staerken-kann-id.4668
-  abstract: >
-    We embed sustainability projects in a navigable digital twin: citizens take a guided virtual
-    walkthrough with audio narration that uses spatial anchoring (the method of loci) to support
-    recall, aided by two purpose-built LLM assistants — one giving source-grounded clarifications,
-    the other facilitating reflective discussion. In a randomized experiment (N = 195) against
-    static visualizations and text consultations, the immersive, spatially anchored presentation
-    improved information recall, shifted attention from individual inconveniences toward collective
-    benefits, and elicited more constructive, solution-focused feedback.
-```
-
 ### How Voting Rules Impact Legitimacy (Nature HSSC 2024) — first-author
 ```yaml
 - title: How Voting Rules Impact Legitimacy

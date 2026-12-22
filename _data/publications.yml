@@ -18,6 +18,29 @@
 # To add a paper, copy a block and fill it in.
 # ---------------------------------------------------------------------------
 
+- title: "Beyond the Townhall: An Integrated Information Environment for Scalable Participatory Urban Planning"
+  authors: C. I. Hausladen, J. Argota Sánchez-Vaquerizo, M. Siebenmann, A. Capozzi, S. Mahajan, D. Helbing
+  venue: ACM Conference on Human Factors in Computing Systems (CHI)
+  venue_short: CHI 2027
+  year: 2027
+  note: Forthcoming
+  image: /images/townhall.jpg
+  url: https://arxiv.org/abs/2604.16348   # swap for the ACM DOI once published, and drop the note
+  arxiv: https://arxiv.org/abs/2604.16348
+  press: https://sustainableswitzerland.ch/artikel/eth/jenseits-der-gemeindeversammlung-wie-visualisierung-die-schweizer-demokratie-staerken-kann-id.4668
+  abstract: >
+    LLMs are increasingly explored for public participation, but less is known about how the
+    information citizens encounter beforehand shapes how they subsequently engage with an AI
+    dialogue partner. In an experiment (N=200) on participatory urban planning, participants learned
+    about a sustainability project adapted from a real street redesign, through text and images or
+    narrated 360-degree video with spatial audio and spatial anchoring; all participants then
+    engaged with the same factual and reflective LLM personas. The immersive condition improved
+    recall and changed what participants said to the agents: they named beneficiaries more often. We
+    contribute (1) a conceptualization of LLMs as dialogue partners complementing a shared
+    information baseline, (2) experimental evidence that the format of this baseline shapes those
+    conversations, and (3) an account of how citizens use and judge factual versus reflective agent
+    roles.
+
 - title: Identifying Latent Intentions via Inverse Reinforcement Learning in Repeated Linear Public Good Games
   authors: C. I. Hausladen, M. H. Schubert, C. Engel
   venue: arXiv preprint
@@ -49,7 +72,7 @@
   image: /images/CLIP1.png
   url: https://dl.acm.org/doi/10.1145/3715275.3732041
   arxiv: https://arxiv.org/abs/2408.14435
-  citations: 18
+  citations: 26
   abstract: >
     We explore social perception of human faces in CLIP, a widely used open-source vision-language
     model. To this end, we compare the similarity in CLIP embeddings between different textual
@@ -81,7 +104,7 @@
   image: /images/LLM_voting/overview.png
   url: https://ojs.aaai.org/index.php/AIES/article/view/31758
   arxiv: https://arxiv.org/abs/2402.01766
-  citations: 130
+  citations: 171
   abstract: >
     This paper investigates the voting behaviors of Large Language Models (LLMs), specifically
     GPT-4 and LLaMA-2, their biases, and how they align with human voting patterns. Our methodology
@@ -104,7 +127,7 @@
   image: /images/warmth.png
   url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0304723
   note: "* equal contribution"
-  citations: 7
+  citations: 10
   abstract: >
     Extensive literature probes labor market discrimination through correspondence studies in which
     researchers send pairs of resumes to employers, which are closely matched except for social
@@ -135,7 +158,7 @@
   year: 2026
   image: /images/pnas-logo.png
   url: https://www.pnas.org/doi/10.1073/pnas.2524747123
-  citations: 1
+  citations: 30
   abstract: >
     Large Language Models (LLMs) such as ChatGPT are transforming how scientists conduct and
     validate research, offering promise as tools to improve scientific reproducibility. However,
@@ -165,7 +188,7 @@
   year: 2026
   image: /images/nature-reproducibility.png
   url: https://www.nature.com/articles/s41586-026-10251-x
-  citations: 17
+  citations: 59
   abstract: >
     Science aspires to be cumulative. Reproducibility efforts strengthen science by testing the
     reliability of published findings, promoting self-correction, and informing policy-making.
@@ -189,7 +212,7 @@
   year: 2020
   image: /images/judicial.png
   url: https://www.sciencedirect.com/science/article/abs/pii/S0144818819303667
-  citations: 65
+  citations: 68
   abstract: >
     This paper draws on machine learning methods for text classification to predict the ideological
     direction of decisions from the associated text. Using a 5% hand-coded sample of cases from U.S.
